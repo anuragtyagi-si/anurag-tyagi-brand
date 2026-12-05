@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 900" width="2400" height="900">
+<rect width="2400" height="900" fill="#F0EEE9"/>
+<g transform="translate(-170,-65) scale(1.05)"><polygon points="500,180 720,710 628,710 500,385 372,710 280,710" fill="#0B3D2E"/><rect x="255" y="450" width="490" height="26" fill="#C9A96E"/><rect x="461" y="476" width="78" height="324" fill="#0B3D2E"/></g>
+<text x="720" y="450" font-family="'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="150" letter-spacing="12" fill="#0B3D2E">ANURAG TYAGI</text>
+<text x="720" y="560" font-family="'Manrope', Arial, sans-serif" font-weight="600" font-size="58" letter-spacing="16" fill="#8A6414">SOLUTION ARCHITECT &amp; FDE</text>
+</svg>

@@ -1,0 +1,200 @@
+[
+ {
+  "file": "favicon-bold-emerald.svg",
+  "size": [
+   1000,
+   1000
+  ],
+  "max_channel_diff": 0,
+  "pixels_diff_gt_32": 0,
+  "pct_diff_gt_32": 0.0,
+  "ink_bbox_original": [
+   200,
+   120,
+   800,
+   880
+  ],
+  "ink_bbox_outlined": [
+   200,
+   120,
+   800,
+   880
+  ]
+ },
+ {
+  "file": "favicon-bold-transparent.svg",
+  "size": [
+   1000,
+   1000
+  ],
+  "max_channel_diff": 0,
+  "pixels_diff_gt_32": 0,
+  "pct_diff_gt_32": 0.0,
+  "ink_bbox_original": [
+   200,
+   120,
+   800,
+   880
+  ],
+  "ink_bbox_outlined": [
+   200,
+   120,
+   800,
+   880
+  ]
+ },
+ {
+  "file": "logo-horizontal-light.svg",
+  "size": [
+   2400,
+   900
+  ],
+  "max_channel_diff": 64,
+  "pixels_diff_gt_32": 179,
+  "pct_diff_gt_32": 0.0083,
+  "ink_bbox_original": [
+   97,
+   124,
+   1964,
+   775
+  ],
+  "ink_bbox_outlined": [
+   97,
+   124,
+   1964,
+   775
+  ]
+ },
+ {
+  "file": "logo-primary-stacked-black.svg",
+  "size": [
+   2000,
+   2000
+  ],
+  "max_channel_diff": 94,
+  "pixels_diff_gt_32": 254,
+  "pct_diff_gt_32": 0.0063,
+  "ink_bbox_original": [
+   363,
+   216,
+   1616,
+   1651
+  ],
+  "ink_bbox_outlined": [
+   363,
+   216,
+   1616,
+   1651
+  ]
+ },
+ {
+  "file": "logo-primary-stacked-dark.svg",
+  "size": [
+   2000,
+   2000
+  ],
+  "max_channel_diff": 78,
+  "pixels_diff_gt_32": 332,
+  "pct_diff_gt_32": 0.0083,
+  "ink_bbox_original": [
+   363,
+   216,
+   1616,
+   1651
+  ],
+  "ink_bbox_outlined": [
+   363,
+   216,
+   1616,
+   1651
+  ]
+ },
+ {
+  "file": "logo-primary-stacked-light.svg",
+  "size": [
+   2000,
+   2000
+  ],
+  "max_channel_diff": 90,
+  "pixels_diff_gt_32": 238,
+  "pct_diff_gt_32": 0.006,
+  "ink_bbox_original": [
+   363,
+   216,
+   1616,
+   1651
+  ],
+  "ink_bbox_outlined": [
+   363,
+   216,
+   1616,
+   1651
+  ]
+ },
+ {
+  "file": "logo-primary-stacked-transparent.svg",
+  "size": [
+   2000,
+   2000
+  ],
+  "max_channel_diff": 46,
+  "pixels_diff_gt_32": 2,
+  "pct_diff_gt_32": 0.0,
+  "ink_bbox_original": [
+   363,
+   216,
+   1616,
+   1651
+  ],
+  "ink_bbox_outlined": [
+   363,
+   216,
+   1616,
+   1651
+  ]
+ },
+ {
+  "file": "monogram-emerald-tile.svg",
+  "size": [
+   1000,
+   1000
+  ],
+  "max_channel_diff": 0,
+  "pixels_diff_gt_32": 0,
+  "pct_diff_gt_32": 0.0,
+  "ink_bbox_original": [
+   255,
+   180,
+   745,
+   800
+  ],
+  "ink_bbox_outlined": [
+   255,
+   180,
+   745,
+   800
+  ]
+ },
+ {
+  "file": "monogram-transparent.svg",
+  "size": [
+   1000,
+   1000
+  ],
+  "max_channel_diff": 0,
+  "pixels_diff_gt_32": 0,
+  "pct_diff_gt_32": 0.0,
+  "ink_bbox_original": [
+   255,
+   180,
+   745,
+   800
+  ],
+  "ink_bbox_outlined": [
+   255,
+   180,
+   745,
+   800
+  ]
+ }
+]
